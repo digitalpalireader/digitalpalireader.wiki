@@ -1,0 +1,38 @@
+- home page [bv, help, feedback]
+- navigation [ql, m/a/t, hier, translations, thai tipitaka]
+- analysis
+- bottom pane
+- context menu [nav, index]
+- shortcuts
+- settings
+- history/bookmarks
+- search
+  - progress, stop, navigate to green link, highlight multiword search term
+  - other options
+  - deep links
+- dictionary
+  - cped/ped/dppn
+  - cepd
+  - a-terms
+  - t-terms
+  - all the dropdown options
+  - some of the search options
+  - deep links
+- check
+  - nav new open
+  - nav deep links
+  - nav-index new open
+  - nav-index deep links
+  - search new open
+  - search deep links
+  - dict new open
+  - dict deep link
+  - thai new open
+  - thai deep link
+  - go to specific para
+  - uri gets updated
+- deeplinks
+  - thai deeplink is not formed
+  - thai deeplink is broken
+  - dict entry deep link is broken
+- quintuple whammy
