@@ -1,4 +1,6 @@
-# Strategy Name: **Definite Transparent Divide & Conquer**
+Strategy Name: 
+- **Definite Transparent Divide & Conquer** (randomly named, can be called anything)
+- Following is the generic "plan" for coming up with the strategy
 
 ## Initial investigation
 
