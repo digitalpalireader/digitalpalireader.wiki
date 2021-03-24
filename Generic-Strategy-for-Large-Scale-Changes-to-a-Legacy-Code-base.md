@@ -14,7 +14,8 @@ Strategy Name:
 
 - can test independent of stages after
   - logical stage is never spread between 2 stages.
-- ship, derisk/bring out all risk
+- ship, derisk / bring out all risk
+  - even within stage work is all done in master => this is so user testing can happen on staging
 - is in the direction of goal (minimal throwaway work)
   - stage n builds on stage n-1
 - is worth a stage (should not be too less)
