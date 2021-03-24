@@ -1,3 +1,5 @@
+As video: https://drive.google.com/file/d/1MIsZPcGsThwVRlcX8fpm7XvRIK_fjG_f/view
+
 - home page [bv, help, feedback]
 - navigation [ql, m/a/t, hier, translations, thai tipitaka]
 - analysis
