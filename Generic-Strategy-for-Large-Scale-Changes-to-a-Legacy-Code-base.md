@@ -38,9 +38,10 @@ Strategy Name:
 
 # Example of this in action
 
-DPR Palemoon to DPR Web itself happened this way. But that work is to large & therefore a distraction to the core point being illustrated here.
-A smaller example was DPR converted to a PWA mid 2020. Here is how it was planned and executed roughly. Plan did change along the way but overall strategy remained the same.
-The commits were named appropriately so that they can be traced down to the stages.
+- DPR Palemoon to DPR Web itself happened this way. But that work is to large & therefore a distraction to the core point being illustrated here.
+- A smaller example was DPR converted to a PWA mid 2020. Here is how it was planned and executed roughly. 
+- Plan did change along the way but overall strategy remained the same.
+- The commits were named appropriately so that they can be traced down to the stages.
 
 ## stages
 ### 0 - re-org the codebase (moving file)
