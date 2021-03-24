@@ -1,5 +1,8 @@
 # Strategy: Definite Transparent Divide & Conquer
 
+## Initial investigation
+
+
 ## Criteria of step boundary
 - can test independent of steps after
   - logical step is never spread between 2 steps.
@@ -19,6 +22,9 @@
 
 ### Caveat
 - does not reduce the importance of clean engineering
+
+## Success criteria
+- Plan will change along the way as new info comes to light but the overall structure of the plan if done right, will hold through out.
 
 # Example of this in action
 
